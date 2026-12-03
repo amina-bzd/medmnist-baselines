@@ -1,0 +1,12 @@
+# ResNet-18 on PneumoniaMNIST (paediatric chest X-ray, normal vs pneumonia), 28x28 greyscale.
+# Training settings follow the MedMNIST v2 paper's baseline.
+dataset: pneumoniamnist
+size: 28
+model: resnet18
+epochs: 100
+batch_size: 128
+lr: 0.001
+milestones: [50, 75]   # learning rate x 0.1 at these epochs
+gamma: 0.1
+augment: false
+seed: 0
