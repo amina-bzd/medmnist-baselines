@@ -1,0 +1,17 @@
+{
+  "dataset": "pneumoniamnist",
+  "data": "medmnist",
+  "model": "resnet18",
+  "size": 28,
+  "seed": 0,
+  "epochs": 100,
+  "best_epoch": 29,
+  "val_auc": 0.9960773112444063,
+  "val_acc": 0.9713740458015268,
+  "test_auc": 0.92465483234714,
+  "test_acc": 0.8509615384615384,
+  "parameters": 11168706,
+  "device": "cuda",
+  "train_seconds": 468.9,
+  "n_train": 4708
+}

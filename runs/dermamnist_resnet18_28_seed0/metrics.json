@@ -1,0 +1,17 @@
+{
+  "dataset": "dermamnist",
+  "data": "medmnist",
+  "model": "resnet18",
+  "size": 28,
+  "seed": 0,
+  "epochs": 100,
+  "best_epoch": 8,
+  "val_auc": 0.9235519028529829,
+  "val_acc": 0.7597208374875374,
+  "test_auc": 0.9186808602485971,
+  "test_acc": 0.7446384039900249,
+  "parameters": 11172423,
+  "device": "cuda",
+  "train_seconds": 688.4,
+  "n_train": 7007
+}

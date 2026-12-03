@@ -23,10 +23,10 @@ Test-set AUC and ACC for ResNet-18 at 28×28. The paper numbers come from Table 
 <!-- results:start -->
 | Dataset | Model | Seeds | Test AUC | Test ACC | Paper AUC | Paper ACC | Train time (min) |
 |---|---|---|---|---|---|---|---|
-| dermamnist | ResNet-18 (28) | – | *not run yet* | *not run yet* | 0.917 | 0.735 | – |
-| pneumoniamnist | ResNet-18 (28) | – | *not run yet* | *not run yet* | 0.944 | 0.854 | – |
+| dermamnist | ResNet-18 (28) | 1 | **0.919** | **0.745** | 0.917 | 0.735 | 11.5 (cuda) |
+| pneumoniamnist | ResNet-18 (28) | 1 | **0.925** | **0.851** | 0.944 | 0.854 | 7.8 (cuda) |
 
-Run the [Colab notebook](notebooks/colab.ipynb) or the commands below. `medmnist-bench report runs --update-readme README.md` then fills this table and adds the learning-curve figure.
+![Validation AUC per epoch](results/curves.png)
 <!-- results:end -->
 
 ## Datasets
